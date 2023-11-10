@@ -62,6 +62,7 @@ public class ArrowCarbonReaderTest extends TestCase {
       fields[4] = new Field("doubleField", DataTypes.DOUBLE);
       fields[5] = new Field("boolField", DataTypes.BOOLEAN);
       fields[6] = new Field("dateField", DataTypes.DATE);
+      
       fields[7] = new Field("timeField", DataTypes.TIMESTAMP);
       fields[8] = new Field("decimalField", DataTypes.createDecimalType(8, 2));
       fields[9] = new Field("varcharField", DataTypes.VARCHAR);
