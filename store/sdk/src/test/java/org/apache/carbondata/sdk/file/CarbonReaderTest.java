@@ -50,8 +50,15 @@ public class CarbonReaderTest {
     while (reader.hasNext()) {
       Object[] row = (Object[])reader.readNextRow();
       Assert.assertEquals("robot" + (i % 10), row[0]);
+<<<<<<< HEAD
       Assert.assertEquals(i, row[1]);
       i++;
+=======
+
+      Assert.assertEquals(i, row[1]);
+      i++;
+
+>>>>>>> 673f65b6b... test
     }
 
     FileUtils.deleteDirectory(new File(path));
